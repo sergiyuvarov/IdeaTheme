@@ -2,12 +2,9 @@
 <idea-plugin>
     <id>com.suva.jetbrains.theme.ggd</id>
     <name>Gray/Green/Dark</name>
-    <version>0.0.7</version>
     <vendor>Sergiy Uvarov</vendor>
 
     <depends>com.intellij.modules.platform</depends>
-
-    <idea-version since-build="252.0" />
 
     <extensions defaultExtensionNs="com.intellij">
         <themeProvider id="com.suva.jetbrains.theme.ggd" path="/theme/light.theme.json"/>
