@@ -3,7 +3,7 @@
 ![Build](https://github.com/sergiyuvarov/IdeaTheme/actions/workflows/build.yml/badge.svg)
 
 <!-- Plugin description -->
-Gray/Green/Dark is a light UI theme for IntelliJ-based IDEs. It uses a light gray background for lists, trees, and tool windows, and includes a custom editor color scheme.
+A soft, understated theme featuring a neutral gray interface for menus, dialogs, and tool windows, a gentle light green editor background, and a classic black terminal. Designed for developers who prefer a balanced alternative to bright light themes and deeply dark interfaces.
 <!-- Plugin description end -->
 
 ## Installation

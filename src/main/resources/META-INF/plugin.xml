@@ -2,9 +2,13 @@
 <idea-plugin>
     <id>com.suva.jetbrains.theme.ggd</id>
     <name>Gray/Green/Dark</name>
-    <vendor>Sergiy Uvarov</vendor>
+    <vendor email="sergiy.uvarov@gmail.com">Sergiy Uvarov</vendor>
 
     <depends>com.intellij.modules.platform</depends>
+
+    <description><![CDATA[
+A soft, understated theme featuring a neutral gray interface for menus, dialogs, and tool windows, a gentle light green editor background, and a classic black terminal. Designed for developers who prefer a balanced alternative to bright light themes and deeply dark interfaces.
+    ]]></description>
 
     <extensions defaultExtensionNs="com.intellij">
         <themeProvider id="com.suva.jetbrains.theme.ggd" path="/theme/light.theme.json"/>
